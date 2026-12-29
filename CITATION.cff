@@ -19,7 +19,7 @@ contact:
   affiliation: VIB
   orcid: 0000-0001-6691-4233
 title: "Containerize data analysis with Docker & Apptainer"
-version: v1.0.0
+version: v1.1.0
 doi: ~
 date-released: 2026-12-29
 keywords:
